@@ -1,0 +1,22 @@
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  role      String   // patient | therapist
+  createdAt DateTime @default(now())
+}
+
+model Therapist {
+  id        String   @id @default(uuid())
+  name      String
+  approach  String
+  price     Float
+  videoUrl  String?
+}
+
+model Session {
+  id           String   @id @default(uuid())
+  patientId    String
+  therapistId  String
+  date         DateTime
+}

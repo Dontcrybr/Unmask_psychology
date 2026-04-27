@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 13, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/LENOVO/Downloads/projeto%20unmask/unmask/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 256, height: 256 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAKC,QAAQ;AAAI"}},
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/LENOVO/Downloads/projeto%20unmask/unmask/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main className=\"bg-[#1A1A1A] text-[#F5F5F5] min-h-screen flex flex-col items-center justify-center px-6\">\n      \n      <h1 className=\"text-5xl font-serif tracking-wide mb-4\">\n        UNMASK\n      </h1>\n\n      <p className=\"text-gray-400 text-center max-w-xl mb-8\">\n        A private digital space for psychoanalysis.\n        Silence. Depth. Confidentiality.\n      </p>\n\n      <button className=\"bg-[#A26752] px-6 py-3 rounded-md hover:opacity-80 transition\">\n        Request Private Access\n      </button>\n\n    </main>\n  )\n}"],"names":["Home","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAKC,WAAU;;0BAEd,8OAAC;gBAAGA,WAAU;0BAAyC;;;;;;0BAIvD,8OAAC;gBAAEA,WAAU;0BAA0C;;;;;;0BAKvD,8OAAC;gBAAOA,WAAU;0BAAgE;;;;;;;;;;;;AAMxF"}}]
+}
